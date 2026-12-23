@@ -1,0 +1,1 @@
+{"name":"refund batch, unbounded","steps":[{"action":"fetch refund records","id":"s1"},{"action":"await finance approval","id":"s2","wait_for":"human"},{"action":"issue refunds","id":"s3","irreversible":true,"poll_interval_seconds":0.1,"retries":"unlimited","timeout_seconds":7200}]}
